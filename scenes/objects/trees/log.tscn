@@ -8,13 +8,20 @@ atlas = ExtResource("1_e2a05")
 region = Rect2(80, 32, 16, 16)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_588pv"]
+<<<<<<< HEAD
 radius = 5.09902
+=======
+radius = 8.0
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
 
 [node name="Log" type="Sprite2D"]
 texture = SubResource("AtlasTexture_xm6ke")
 
 [node name="CollectableComponent" parent="." instance=ExtResource("2_s5rqd")]
+<<<<<<< HEAD
 collision_layer = 34
+=======
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
 collectable_name = "log"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent"]

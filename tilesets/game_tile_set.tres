@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 [gd_resource type="TileSet" load_steps=15 format=3 uid="uid://bh1ytey450d1d"]
+=======
+[gd_resource type="TileSet" load_steps=14 format=3 uid="uid://bh1ytey450d1d"]
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
 
 [ext_resource type="PackedScene" uid="uid://dq6713q0ipxf0" path="res://scenes/houses/large_house.tscn" id="1_pudl8"]
 [ext_resource type="Texture2D" uid="uid://duokj1vtsih8g" path="res://assets/game/Tilesets/Water.png" id="1_tjtrf"]
@@ -7,7 +11,10 @@
 [ext_resource type="Texture2D" uid="uid://cfv2t3i5b5q4o" path="res://assets/game/Objects/Basic_Grass_Biom_things.png" id="4_7cqdy"]
 [ext_resource type="PackedScene" uid="uid://ce7sgi7fqyh3o" path="res://scenes/objects/trees/small_tree.tscn" id="6_uk42g"]
 [ext_resource type="PackedScene" uid="uid://d4l3cm8eim6va" path="res://scenes/objects/trees/large_tree.tscn" id="7_yewih"]
+<<<<<<< HEAD
 [ext_resource type="PackedScene" uid="uid://brimiv2jars57" path="res://scenes/objects/rocks/rock.tscn" id="8_8yb5x"]
+=======
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_uk42g"]
 scenes/1/scene = ExtResource("1_pudl8")
@@ -485,7 +492,10 @@ texture = ExtResource("4_7cqdy")
 scenes/1/scene = ExtResource("1_pudl8")
 scenes/2/scene = ExtResource("6_uk42g")
 scenes/3/scene = ExtResource("7_yewih")
+<<<<<<< HEAD
 scenes/5/scene = ExtResource("8_8yb5x")
+=======
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
 
 [resource]
 terrain_set_0/mode = 0

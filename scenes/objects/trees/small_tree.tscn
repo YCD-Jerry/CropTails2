@@ -1,17 +1,26 @@
+<<<<<<< HEAD
 [gd_scene load_steps=10 format=3 uid="uid://ce7sgi7fqyh3o"]
 
 [ext_resource type="Texture2D" uid="uid://cfv2t3i5b5q4o" path="res://assets/game/Objects/Basic_Grass_Biom_things.png" id="1_a8qts"]
 [ext_resource type="Shader" uid="uid://cjl632pqedxc8" path="res://scenes/objects/shake.gdshader" id="1_w057i"]
+=======
+[gd_scene load_steps=8 format=3 uid="uid://ce7sgi7fqyh3o"]
+
+[ext_resource type="Texture2D" uid="uid://cfv2t3i5b5q4o" path="res://assets/game/Objects/Basic_Grass_Biom_things.png" id="1_a8qts"]
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
 [ext_resource type="Script" uid="uid://b6bol6sie65j3" path="res://scenes/objects/trees/small_tree.gd" id="2_g5iuu"]
 [ext_resource type="PackedScene" uid="uid://cv1fu1lvgx4uk" path="res://scenes/components/hurt_component.tscn" id="2_xyb6m"]
 [ext_resource type="PackedScene" uid="uid://p5mwtxvn6704" path="res://scenes/components/damage_component.tscn" id="4_w057i"]
 
+<<<<<<< HEAD
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_skbjc"]
 resource_local_to_scene = true
 shader = ExtResource("1_w057i")
 shader_parameter/shake_intensity = 0.0
 shader_parameter/shake_speed = 20.0
 
+=======
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
 [sub_resource type="AtlasTexture" id="AtlasTexture_xyb6m"]
 atlas = ExtResource("1_a8qts")
 region = Rect2(0, 0, 16, 32)
@@ -23,7 +32,10 @@ radius = 5.0
 size = Vector2(10, 22)
 
 [node name="SmallTree" type="Sprite2D"]
+<<<<<<< HEAD
 material = SubResource("ShaderMaterial_skbjc")
+=======
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
 position = Vector2(0, -12)
 texture = SubResource("AtlasTexture_xyb6m")
 script = ExtResource("2_g5iuu")
@@ -43,4 +55,7 @@ shape = SubResource("RectangleShape2D_au4vd")
 debug_color = Color(0.789657, 0.265223, 0.83792, 0.42)
 
 [node name="DamageComponent" parent="." instance=ExtResource("4_w057i")]
+<<<<<<< HEAD
 max_damage = 2
+=======
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4

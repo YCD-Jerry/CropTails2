@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [gd_scene load_steps=10 format=3 uid="uid://brimiv2jars57"]
 
 [ext_resource type="Shader" uid="uid://cjl632pqedxc8" path="res://scenes/objects/shake.gdshader" id="1_bntui"]
@@ -43,3 +44,8 @@ debug_color = Color(0.878632, 0.177485, 0.715159, 0.42)
 
 [node name="DamageComponent" parent="." instance=ExtResource("4_wj66e")]
 max_damage = 2
+=======
+[gd_scene format=3 uid="uid://brimiv2jars57"]
+
+[node name="Rock" type="Sprite2D"]
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4

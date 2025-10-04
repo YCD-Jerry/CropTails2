@@ -1,4 +1,5 @@
 extends Sprite2D
+<<<<<<< HEAD
 
 @onready var hurt_component: HurtComponent = $HurtComponent
 @onready var damage_component: DamageComponent = $DamageComponent
@@ -24,3 +25,5 @@ func add_stone_scene() -> void:
 	var stone_instance = stone_scene.instantiate() as Node2D
 	stone_instance.global_position = global_position
 	get_parent().add_child(stone_instance)	
+=======
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
